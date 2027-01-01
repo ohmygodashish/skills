@@ -55,7 +55,7 @@ The generated handoff file saved to `.agents/handoff/<theme-slug>-handoff.md` MU
 - Known technical debt, failing tests, edge cases, or potential pitfalls to watch out for.
 
 ### 6. Recommended Agent Skills & Tools
-- List specific AI skills (e.g. `/plan`, `create-specification`, `resume-diagnoser`) or tools the incoming agent should execute first.
+- List specific AI skills (e.g. `/plan`, `create-specification`, `resume`) or tools the incoming agent should execute first.
 
 ---
 

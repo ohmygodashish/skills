@@ -84,10 +84,7 @@ The script only ever replaces symlinks. If a destination entry is a real directo
 ### Career
 | Skill | Description | Doc | Skill Spec |
 | :--- | :--- | :--- | :--- |
-| **`resume-diagnoser`** | ATS-style diagnostic scan & top 5 impact fixes | [`docs`](./docs/career/resume-diagnoser.md) | [`SKILL.md`](./skills/career/resume-diagnoser/SKILL.md) |
-| **`resume-hiring-manager`** | Realistic mock interview with scoring & hireability feedback | [`docs`](./docs/career/resume-hiring-manager.md) | [`SKILL.md`](./skills/career/resume-hiring-manager/SKILL.md) |
-| **`resume-recruiter`** | Market keyword research & missing skill analysis | [`docs`](./docs/career/resume-recruiter.md) | [`SKILL.md`](./skills/career/resume-recruiter/SKILL.md) |
-| **`resume-rewriter`** | Rewrite resume bullets using Google's XYZ formula | [`docs`](./docs/career/resume-rewriter.md) | [`SKILL.md`](./skills/career/resume-rewriter/SKILL.md) |
+| **`resume`** | ATS diagnosis, recruiter keyword review, XYZ bullet rewrites & mock interviews | [`docs`](./docs/career/resume.md) | [`SKILL.md`](./skills/career/resume/SKILL.md) |
 
 ---
 
