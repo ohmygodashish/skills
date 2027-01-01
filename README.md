@@ -71,13 +71,9 @@ The script only ever replaces symlinks. If a destination entry is a real directo
 ### Learning
 | Skill | Description | Doc | Skill Spec |
 | :--- | :--- | :--- | :--- |
-| **`core-concept-deconstruction`** | Deconstruct complex topics into first principles | [`docs`](./docs/learning/core-concept-deconstruction.md) | [`SKILL.md`](./skills/learning/core-concept-deconstruction/SKILL.md) |
+| **`learning-tutor`** | Deconstruct, explain back, audit gaps & simulate application | [`docs`](./docs/learning/learning-tutor.md) | [`SKILL.md`](./skills/learning/learning-tutor/SKILL.md) |
+| **`learning-planner`** | Fast-track practical competence & day-by-day milestone curriculum | [`docs`](./docs/learning/learning-planner.md) | [`SKILL.md`](./skills/learning/learning-planner/SKILL.md) |
 | **`exam-notes-generator`** | Generate targeted study guides and flashcard notes | [`docs`](./docs/learning/exam-notes-generator.md) | [`SKILL.md`](./skills/learning/exam-notes-generator/SKILL.md) |
-| **`knowledge-gap-audit`** | Identify and bridge hidden knowledge gaps | [`docs`](./docs/learning/knowledge-gap-audit.md) | [`SKILL.md`](./skills/learning/knowledge-gap-audit/SKILL.md) |
-| **`live-feynman-auditor`** | Audit real-time conceptual understanding using the Feynman Technique | [`docs`](./docs/learning/live-feynman-auditor.md) | [`SKILL.md`](./skills/learning/live-feynman-auditor/SKILL.md) |
-| **`logic-flaw-simulator`** | High-stakes practical scenario simulation to expose logic flaws | [`docs`](./docs/learning/logic-flaw-simulator.md) | [`SKILL.md`](./skills/learning/logic-flaw-simulator/SKILL.md) |
-| **`personalized-learning-planner`** | Day-by-day milestone-based curriculum planner | [`docs`](./docs/learning/personalized-learning-planner.md) | [`SKILL.md`](./skills/learning/personalized-learning-planner/SKILL.md) |
-| **`time-constrained-learning`** | Fast-track practical competence within a tight timeline | [`docs`](./docs/learning/time-constrained-learning.md) | [`SKILL.md`](./skills/learning/time-constrained-learning/SKILL.md) |
 
 ---
 
