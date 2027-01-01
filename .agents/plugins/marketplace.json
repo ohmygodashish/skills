@@ -1,7 +1,7 @@
 {
   "name": "ohmygodashish-skills",
   "interface": {
-    "displayName": "Ashish Skills"
+    "displayName": "ohmySkills"
   },
   "plugins": [
     {
