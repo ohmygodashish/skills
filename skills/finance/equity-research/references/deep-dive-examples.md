@@ -1,4 +1,4 @@
-# Stock Research Executor - Examples
+# Equity Research - Deep-Dive Examples
 
 This document provides practical examples of how to execute the 8-phase investment due diligence process.
 
@@ -17,7 +17,7 @@ This document provides practical examples of how to execute the 8-phase investme
 
 ### Context
 
-**Input**: Structured research prompt from `stock-question-refiner` for Kweichow Moutai (600519.SH)
+**Input**: Structured research prompt (from the user or screening handoff) for Kweichow Moutai (600519.SH)
 
 **Investment Style**: Value investing, conservative risk tolerance, long-term holding
 
@@ -82,7 +82,7 @@ Single consolidated report with all phases as sections
 
 ### Context
 
-**Input**: Structured research prompt from `stock-question-refiner` for Reliance Industries (RELIANCE.NS)
+**Input**: Structured research prompt (from the user or screening handoff) for Reliance Industries (RELIANCE.NS)
 
 **Market**: Indian (NSE)
 **Investment Style**: Growth + value, balanced risk tolerance, long-term holding
@@ -462,7 +462,7 @@ Kweichow Moutai is China's leading premium baijiu producer with a dominant marke
 
 ### Citation Validation
 
-After completing a phase, invoke `citation-validator` skill:
+After completing a phase, run a citation verification pass:
 
 ```
 Please validate the citations in the Phase 1 section of RESEARCH/STOCK_600519_Kweichow_Moutai_Research_Report.md
@@ -730,9 +730,10 @@ This examples file demonstrates:
 3. **Indian Market Agent Patterns**: How agents use Screener.in and Sovrenn.com for Indian stock research
 4. **Parallel Agent Deployment**: How to launch multiple agents simultaneously
 5. **Phase Report Generation**: How to create structured phase sections within a single report
-6. **Quality Assurance**: How to use citation-validator to ensure quality
+6. **Quality Assurance**: How to run a citation verification pass to ensure quality
 7. **Final Synthesis**: How to create a comprehensive executive summary
 
-For detailed phase-by-phase instructions, see [phases.md](phases.md).
-For overall execution instructions, see [instructions.md](instructions.md).
-For core skill definition, see [SKILL.md](SKILL.md).
+For detailed phase-by-phase instructions, see [deep-dive-phases.md](deep-dive-phases.md).
+For overall execution instructions, see [deep-dive-instructions.md](deep-dive-instructions.md).
+For the deep-dive mode workflow and report specification, see [deep-dive.md](deep-dive.md).
+For core skill definition and shared guardrails, see [SKILL.md](../SKILL.md).

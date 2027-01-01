@@ -1,4 +1,4 @@
-# Stock Research Executor - Phase-by-Phase Instructions
+# Equity Research - Deep-Dive Phase-by-Phase Instructions
 
 This document provides detailed instructions for each of the 8 phases of investment due diligence, including specific research objectives, agent deployment strategies, and output templates.
 
@@ -2109,7 +2109,7 @@ Phases 2 (Industry) and 6 (Sentiment) feed context but are not separately weight
 - Mixed → "Hold"
 - Weak → "Avoid"
 
-**Note on handoffs from `stock-shortlist-agent`**: The screener produces a 0-10.0 Screener Score (4-dimension weighted: Financial Fit 35% / Moat Quality 25% / Risk-Adjusted Upside 25% / Consensus Signal 15%). The two scores are **not directly comparable** - the screener ranks for screening; the executor re-derives from its own 8-phase analysis. Do not copy the screener's score forward into the executor's Final Score. The screener score is a probabilistic hint only.
+**Note on handoffs from screening mode**: The screener produces a 0-10.0 Screener Score (4-dimension weighted: Financial Fit 35% / Moat Quality 25% / Risk-Adjusted Upside 25% / Consensus Signal 15%). The two scores are **not directly comparable** - the screener ranks for screening; the deep-dive re-derives from its own 8-phase analysis. Do not copy the screener's score forward into the deep-dive's Final Score. The screener score is a probabilistic hint only.
 
 ---
 
@@ -2132,4 +2132,5 @@ Combine all findings into a comprehensive investment due diligence report and pr
 
 ---
 
-For execution examples demonstrating these phases, see [examples.md](examples.md).
+For execution examples demonstrating these phases, see [deep-dive-examples.md](deep-dive-examples.md).
+For the deep-dive mode workflow and report specification, see [deep-dive.md](deep-dive.md).
