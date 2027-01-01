@@ -1,0 +1,33 @@
+{
+  "name": "skills",
+  "version": "1.0.0",
+  "description": "Curated AI agent skills for engineering, learning, career, finance, and productivity.",
+  "author": {
+    "name": "Ashish Prajapati",
+    "url": "https://github.com/ohmygodashish"
+  },
+  "homepage": "https://github.com/ohmygodashish/skills",
+  "repository": "https://github.com/ohmygodashish/skills",
+  "license": "MIT",
+  "keywords": ["skills", "engineering", "learning", "career", "finance", "productivity"],
+  "skills": [
+    "./skills/career",
+    "./skills/engineering",
+    "./skills/finance",
+    "./skills/learning",
+    "./skills/productivity"
+  ],
+  "interface": {
+    "displayName": "Ashish Skills",
+    "shortDescription": "Curated AI agent skills",
+    "longDescription": "Curated AI agent skills for engineering, learning, career, finance, and productivity.",
+    "developerName": "Ashish Prajapati",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://github.com/ohmygodashish/skills",
+    "defaultPrompt": [
+      "Use a relevant skill from this collection",
+      "Help me choose a skill for my task"
+    ]
+  }
+}

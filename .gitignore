@@ -153,3 +153,6 @@ vite.config.ts.timestamp-*
 # Market data and research output
 MARKET_DATA/
 RESEARCH/
+
+# macOS metadata
+.DS_Store
