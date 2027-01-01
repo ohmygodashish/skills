@@ -32,6 +32,29 @@ npx skills@latest update <name>
 
 ---
 
+## Plugin Marketplace Installation
+
+Install the full skill collection as a managed plugin.
+
+### Claude Code
+Run inside Claude Code:
+```text
+/plugin install skills --marketplace ohmygodashish/skills
+```
+
+### Codex
+```bash
+codex plugin marketplace add ohmygodashish/skills
+codex plugin add skills@ohmygodashish-skills
+```
+
+### Antigravity
+```bash
+agy plugin install https://github.com/ohmygodashish/skills
+```
+
+---
+
 ## Maintainer & Development Utilities
 
 If you clone or fork this repository to develop/test your own skills locally:
