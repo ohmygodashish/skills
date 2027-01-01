@@ -94,7 +94,7 @@ The script only ever replaces symlinks. If a destination entry is a real directo
 ### Learning
 | Skill | Description | Doc | Skill Spec |
 | :--- | :--- | :--- | :--- |
-| **`learning-tutor`** | Deconstruct, explain back, audit gaps & simulate application | [`docs`](./docs/learning/learning-tutor.md) | [`SKILL.md`](./skills/learning/learning-tutor/SKILL.md) |
+| **`learning-tutor`** | Adaptive Socratic tutoring: diagnostics, subskill map, linchpin intros, Feynman checks, audits & scenarios | [`docs`](./docs/learning/learning-tutor.md) | [`SKILL.md`](./skills/learning/learning-tutor/SKILL.md) |
 | **`learning-planner`** | Fast-track practical competence & day-by-day milestone curriculum | [`docs`](./docs/learning/learning-planner.md) | [`SKILL.md`](./skills/learning/learning-planner/SKILL.md) |
 | **`exam-notes-generator`** | Generate targeted study guides and flashcard notes | [`docs`](./docs/learning/exam-notes-generator.md) | [`SKILL.md`](./skills/learning/exam-notes-generator/SKILL.md) |
 

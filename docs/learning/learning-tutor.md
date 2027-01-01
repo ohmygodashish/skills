@@ -2,20 +2,21 @@
 
 ## What it does
 
-`learning-tutor` is a conceptual learning coach with four modes: deconstruct a dense or confusing text from its linchpin idea and gate comprehension with three diagnostic questions, run a live Feynman-style teach-back that intercepts jargon, skipped steps, and inaccurate oversimplification, audit claimed expertise with five deceptive conceptual questions that expose foundational gaps, or run a high-stakes scenario simulator with Socratic correction and a two-attempt minimum until mastery. Use it when the user faces confusing material, wants to explain something simply, wants claimed mastery tested, or wants to apply a concept under pressure.
+`learning-tutor` runs a single adaptive Socratic tutoring loop from baseline to mastery. It combines diagnostic placement, subskill tracking (`new`, `shaky`, `solid`), linchpin-and-analogy introductions for new material, one-question-at-a-time Socratic drills, Feynman teach-back checks, deceptive gap audits, realistic scenarios, interleaved recall, and an integrative final problem.
+
+One-off "explain X" or "what is X" questions are answered normally without starting the loop.
 
 ## When to reach for it
 
-You invoke this by typing `/learning-tutor`.
+Invoke `/learning-tutor` with a topic, pasted text, or learning request. There is no mode menu; requests route directly to the matching entry point in the loop:
 
-The four modes run in this ideal learning order: **deconstruct** (understand the linchpin idea first), **feynman** (explain it back simply and expose gaps in real time), **gap-audit** (test claimed mastery and audit remaining gaps), then **simulator** (practise applying it under realistic pressure). A request that clearly maps to one mode goes straight to it. A bare `/learning-tutor` or open-ended request lists the four modes and asks whether to run the full sequence (recommended) or only selected modes, then waits for the answer.
-
-| Your situation | What `learning-tutor` gives back |
+| Your situation | Where `learning-tutor` starts |
 | --- | --- |
-| Facing dense, jargon-heavy technical documentation or theory | Deconstruct mode: isolates the single linchpin sentence, explains it with a grounded everyday analogy, then gates progress behind 3 diagnostic questions |
-| Consolidating learning by teaching a concept in real time | Feynman mode: live Feynman-style teach-back that interrupts jargon, logical leaps, and inaccurate oversimplification, ending with a diagnostic comprehension breakdown |
-| Claiming expertise in a technical framework or domain | Gap-audit mode: 5 deceptive conceptual queries that expose hidden foundational gaps, each answered with an uncompromising objective critique |
-| Building operational intuition through trial and error | Simulator mode: high-stakes practical scenarios with Socratic guiding questions, explicit solutions withheld until at least two attempts, repeating until mastery without hesitation |
+| "Teach me X", "drill me", "help me master X" | Diagnostic placement (2-4 questions, skipped for beginners), subskill map, then the full Socratic loop |
+| Pasted dense, jargon-heavy source text | Introduction: isolates the linchpin idea, explains it with an everyday analogy, then moves into Socratic questioning |
+| "Let me explain X" or Feynman teach-back | Explain-back check: flags undefined jargon, skipped steps, and accuracy-breaking oversimplifications |
+| "Test me", "audit me", "quiz me", or claimed expertise | Strict 5-question audit (deceptive conceptual questions, one at a time), objective critique, gap report, and an offer to drill weak spots |
+| "Give me a scenario" or apply under pressure | Application check: one realistic scenario or practical exercise with Socratic error correction |
 
 ## Underlying Specification
 
