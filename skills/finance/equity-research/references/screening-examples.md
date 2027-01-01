@@ -1,6 +1,6 @@
 # Worked Examples
 
-This file contains synthetic worked examples for the `stock-shortlist-agent` skill. **All company names, tickers, and financial figures in these examples are ILLUSTRATIVE FICTIONAL DATA. They do not represent real companies and must not be used for actual investment decisions.**
+This file contains synthetic worked examples for the screening mode of the `equity-research` skill. **All company names, tickers, and financial figures in these examples are ILLUSTRATIVE FICTIONAL DATA. They do not represent real companies and must not be used for actual investment decisions.**
 
 The examples demonstrate the output format, scoring methodology, and post-report handoff prompt that the screener produces. Use them as a pattern-match reference when running the screener on real data.
 
@@ -29,7 +29,7 @@ The examples demonstrate the output format, scoring methodology, and post-report
 4. [Comparative Analysis](#comparative-analysis)
 5. [Screening Methodology](#screening-methodology)
 6. [Limitations and Caveats](#limitations-and-caveats)
-7. [Next Step: Deep-Dive via `stock-research-executor`](#next-step-deep-dive-via-stock-research-executor)
+7. [Next Step: Deep-Dive](#next-step-deep-dive)
 8. [Sources](#sources)
 9. [Post-Report Handoff Prompt](#post-report-handoff-prompt)
 
@@ -72,7 +72,7 @@ Parameters were interpreted from a vague natural-language request: *"Find me hig
 **Score band key**: ≥8.5 = Strong | 6.5-8.4 = Quality | 4.5-6.4 = Mixed | <4.5 = Weak
 **Style Fit key**: HIGH = Financial Fit ≥7 | MED = 5-6 | LOW = <5
 
-### Recommended for Deep-Dive via `stock-research-executor`
+### Recommended for Deep-Dive
 
 1. **AETHER (Aether Industrial, fictional)** - top score (8.6/Strong) on the back of 32% revenue CAGR and 4/5 moat rating driven by a specialized component supply contract.
 2. **MEDIVA (Mediva Diagnostics, fictional)** - 7.9/Quality with the cleanest balance sheet in the shortlist and a defensible moat from a 12-year-old distribution network.
@@ -436,9 +436,9 @@ Primary data URL: https://www.screener.in/company/NEUROLUME/
 
 ---
 
-## Next Step: Deep-Dive via `stock-research-executor`
+## Next Step: Deep-Dive
 
-Pass any of the above tickers into `stock-research-executor` for full 8-phase investment due diligence. The executor produces a single report at `RESEARCH/STOCK_[ticker]_[company]_Research_Report.md`.
+Pass any of the above tickers into the `equity-research` deep-dive mode for full 8-phase investment due diligence. The deep-dive mode produces a single report at `RESEARCH/STOCK_[ticker]_[company]_Research_Report.md`.
 
 Recommended order based on Screener Score:
 1. **AETHER (fictional)** - 8.6 / Strong - highest score, defensible moat, clean balance sheet
@@ -446,7 +446,7 @@ Recommended order based on Screener Score:
 3. **TERRAGRID (fictional)** - 7.4 / Quality - best margin expansion in the cohort, execution-led moat
 
 To deep-dive, reply with:
-- **"Deep-dive Rank 1"** - invokes `stock-research-executor` for the top pick
+- **"Deep-dive Rank 1"** - invokes the deep-dive mode for the top pick
 - **"Deep-dive [TICKER]"** - invokes for a specific candidate
 - **"Skip"** - keep the shortlist only
 
@@ -502,16 +502,16 @@ To deep-dive, reply with:
 ## Post-Report Handoff Prompt
 
 ```
-Would you like me to invoke stock-research-executor for any of these candidates?
+Would you like me to run the deep-dive on any of these candidates?
 
 Reply with:
-  (a) "Deep-dive Rank 1"     - invoke the executor for the top pick
+  (a) "Deep-dive Rank 1"     - invoke the deep-dive mode for the top pick
   (b) "Deep-dive [TICKER]"   - invoke for a specific candidate
   (c) "Skip"                 - keep the shortlist only, no handoff
   (d) "Adjust"               - change a parameter first, then handoff
 
 A one-line handoff will pass: ticker, company, market, style, holding period.
-The executor will ask for any additional parameters it needs.
+The deep-dive will ask for any additional parameters it needs.
 ```
 
 ---
@@ -522,7 +522,7 @@ This example demonstrates:
 
 1. **A complete Indian small-cap growth screen** with 5 candidates (3 PASS, 2 BORDERLINE-promoted)
 2. **The 4-dimension weighted Screener Score** (0-10.0) with text bands (Strong / Quality / Mixed / Weak)
-3. **Moat ratings 0-5** with one-line justification (aligned with `stock-research-executor` Phase 7)
+3. **Moat ratings 0-5** with one-line justification (aligned with the deep-dive mode's Phase 7)
 4. **Realistic Indian small-cap data** (₹1,500-4,500 Cr market cap, NSE-listed, Indian fiscal year)
 5. **Style-Criteria Compliance Summary** showing each candidate against the four primary filters
 6. **Documented FAIL examples** in the methodology section, so the pattern of exclusion is visible

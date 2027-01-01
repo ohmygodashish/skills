@@ -87,8 +87,7 @@ The script only ever replaces symlinks. If a destination entry is a real directo
 ### Finance
 | Skill | Description | Doc | Skill Spec |
 | :--- | :--- | :--- | :--- |
-| **`stock-research-executor`** | 8-phase fundamental due diligence & investment research reports | [`docs`](./docs/finance/stock-research-executor.md) | [`SKILL.md`](./skills/finance/stock-research-executor/SKILL.md) |
-| **`stock-shortlist-agent`** | Multi-agent parallel stock screening & shortlist generator | [`docs`](./docs/finance/stock-shortlist-agent.md) | [`SKILL.md`](./skills/finance/stock-shortlist-agent/SKILL.md) |
+| **`equity-research`** | Two-mode equity research: multi-agent stock screening & shortlists, plus 8-phase fundamental due diligence | [`docs`](./docs/finance/equity-research.md) | [`SKILL.md`](./skills/finance/equity-research/SKILL.md) |
 | **`tardis-datasets`** | Discover, stream, cut, and model Tardis daily gzipped CSV market data | [`docs`](./docs/finance/tardis-datasets.md) | [`SKILL.md`](./skills/finance/tardis-datasets/SKILL.md) |
 
 ---

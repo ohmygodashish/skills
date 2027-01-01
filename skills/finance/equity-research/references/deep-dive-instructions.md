@@ -1,16 +1,16 @@
-# Stock Research Executor - Instructions
+# Equity Research - Deep-Dive Instructions
 
 ## Purpose
 
-This document provides detailed instructions for executing the 8-phase investment due diligence process. It expands on the core SKILL.md with specific guidance, workflows, and best practices.
+This document provides detailed instructions for executing the 8-phase investment due diligence process. It expands on [deep-dive.md](deep-dive.md) and [SKILL.md](../SKILL.md) with specific guidance, workflows, and best practices.
 
 ## Prerequisites
 
 Before using this skill, you should have:
 
-1. **A structured research prompt** from `stock-question-refiner`
+1. **A structured research prompt** from the user or from a screening-mode handoff
  - Contains: Stock ticker, investment style, time horizon, research scope, output requirements
- - If missing, invoke `stock-question-refiner` first
+ - If missing, collect the missing parameters using Step 1 of [deep-dive.md](deep-dive.md) before proceeding
 
 2. **Clear understanding of constraints**
  - Investment parameters (style, risk tolerance, priorities)
@@ -32,7 +32,7 @@ Before using this skill, you should have:
 │ Stock Research Execution Framework │
 └─────────────────────────────────────────────────────────────┘
 
-Input: Structured Research Prompt (from stock-question-refiner)
+Input: Structured Research Prompt (from the user or screening handoff)
  │
  ▼
 ┌─────────────────────────────────────────────────────────────┐
@@ -62,7 +62,7 @@ Input: Structured Research Prompt (from stock-question-refiner)
  ▼
 ┌─────────────────────────────────────────────────────────────┐
 │ Step 4: Quality Assurance │
-│ - Citation verification (use citation-validator skill) │
+│ - Citation verification (self-check against shared format) │
 │ - Cross-validation checks │
 │ - Completeness review │
 └─────────────────────────────────────────────────────────────┘
@@ -145,18 +145,18 @@ I've received your structured research request. Let me confirm my understanding:
 I'll now create a detailed research execution plan. One moment...
 ```
 
-### Receiving Handoff from `stock-shortlist-agent`
+### Receiving a Handoff from Screening Mode (within this skill)
 
-If the prompt arrives as a one-line handoff from the shortlist agent (e.g. "Deep-dive [TICKER] ([Company], [Market], [Style], [Holding Period])"):
+If the prompt arrives as a one-line handoff from the screening mode (e.g. "Deep-dive [TICKER] ([Company], [Market], [Style], [Holding Period])"):
 
 - **Ticker, company, market, style, and holding period are pre-filled** - accept them without re-asking.
 - **Risk tolerance is not pre-filled** - default to "balanced" and ask the user to confirm.
 - **Phase Priority is suggested by the screener's style** - apply the table below.
 - **Proceed with Steps 2-8 unchanged** - the shortlist's pre-flagged risks and the screener score are inputs, not conclusions.
-- **A-E source quality and 0-5 moat scale are shared with the shortlist agent** - do not re-derive these from scratch.
-- **The screener's Screener Score is a probabilistic hint only** - the executor's Final Score is re-derived from its own 4-dimension analysis. Do not copy the screener's score forward.
+- **A-E source quality and 0-5 moat scale are shared with screening mode** - do not re-derive these from scratch.
+- **The screener's Screener Score is a probabilistic hint only** - the deep-dive's Final Score is re-derived from its own 4-dimension analysis. Do not copy the screener's score forward.
 
-#### Style → Phase Priority Table (when handed off from shortlist agent)
+#### Style → Phase Priority Table (when handed off from screening mode)
 
 | Style | Deep-Dive Phases | Standard | Streamlined |
 |-------|------------------|----------|-------------|
@@ -169,14 +169,14 @@ If the prompt arrives as a one-line handoff from the shortlist agent (e.g. "Deep
 
 #### Handoff Format
 
-The shortlist agent passes a one-line handoff in this format:
+The screening mode passes a one-line handoff in this format:
 ```
 Deep-dive [TICKER] ([Company], [Market], [Style], [Holding Period])
 ```
 
 Example: "Deep-dive RELIANCE.NS (Reliance Industries, India, Growth, Medium)"
 
-The executor should:
+Deep-dive mode should:
 1. Parse ticker, company, market, style, holding period from the one-line handoff.
 2. Map the style to Phase Priority using the table above.
 3. Ask the user to confirm risk tolerance (default: balanced).
@@ -515,7 +515,7 @@ Phase [X] Agent Results Summary:
 
 After completing research for a phase, perform citation checks:
 
-**Use citation-validator skill**:
+**Run a citation verification pass**:
 ```
 Please validate the citations in [file path].
 
@@ -529,7 +529,7 @@ Check for:
 Provide correction recommendations where needed.
 ```
 
-**Self-Check Before Invoking Validator**:
+**Self-Check Before Finalizing Citations**:
 - [ ] Every factual claim has a citation
 - [ ] Citation format is consistent
 - [ ] Source is rated (A-E scale)
@@ -901,5 +901,7 @@ This helps user see progress and allows resumption if interrupted.
 
 ---
 
-For detailed phase-by-phase instructions, see [phases.md](phases.md).
-For execution examples, see [examples.md](examples.md).
+For detailed phase-by-phase instructions, see [deep-dive-phases.md](deep-dive-phases.md).
+For execution examples, see [deep-dive-examples.md](deep-dive-examples.md).
+For the deep-dive mode workflow and report specification, see [deep-dive.md](deep-dive.md).
+For shared guardrails and mode selection, see [SKILL.md](../SKILL.md).
